@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Creative Block (404) | FastArt Pro v2</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+</head>
+<body class="bg-dark" style="display: flex; align-items: center; justify-content: center; min-height: 100vh; text-align: center; color: #fff;">
+  <div class="cursor-main" style="background: var(--text-light);"></div>
+  <div class="cursor-outer" style="border-color: var(--text-light);"></div>
+
+  <div class="container">
+    <span class="section-tag" style="color: var(--accent-terra);">Error 404</span>
+    <h1 class="staggered-title" style="margin-bottom: 3rem;">
+      <span>Creative</span>
+      <span>Block?</span>
+    </h1>
+    <p style="opacity: 0.7; max-width: 500px; margin: 0 auto 4rem;">The page you're searching for is currently off the canvas. Let's get you back to the gallery.</p>
+    <a href="index.html" class="btn-v2" style="background: var(--accent-terra);">Return Home</a>
+  </div>
+
+  <script>
+    // Minimal cursor logic for 404
+    document.addEventListener('mousemove', (e) => {
+      gsap.to('.cursor-main', { x: e.clientX, y: e.clientY, duration: 0 });
+      gsap.to('.cursor-outer', { x: e.clientX, y: e.clientY, duration: 0.15 });
+    });
+  </script>
+</body>
+</html>

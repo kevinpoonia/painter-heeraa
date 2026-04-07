@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="rollerGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f4a261" />
+      <stop offset="100%" stop-color="#e76f51" />
+    </linearGradient>
+  </defs>
+  <!-- Roller Handle -->
+  <path d="M 25 35 L 15 35 L 15 75 L 45 75 L 45 65" fill="none" stroke="#264653" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="40" y="60" width="10" height="35" rx="5" fill="#2a9d8f" />
+  <!-- Roller Cylinder -->
+  <rect x="25" y="20" width="55" height="30" rx="8" fill="url(#rollerGrad)" />
+  <g transform="translate(62, 5)">
+    <!-- Diamond/Heera -->
+    <path d="M 12 0 L 24 10 L 12 30 L 0 10 Z" fill="#e9c46a" />
+    <polygon points="4,10 20,10 12,5" fill="#f4a261" />
+  </g>
+</svg>

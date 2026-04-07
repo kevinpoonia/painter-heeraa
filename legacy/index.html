@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FastArt Pro v2 | Premium Mural & Graffiti Studio Noida</title>
+  <meta name="description" content="High-density, premium mural and wall painting studio in Noida. Immerse yourself in the world of artistic storytelling." />
+  
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.20/dist/lenis.min.js"></script>
+</head>
+<body>
+  <!-- CUSTOM CURSOR -->
+  <div class="cursor-main"></div>
+  <div class="cursor-outer"></div>
+
+  <!-- NAV v2 -->
+  <nav id="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo-v2">FASTART <span>PRO</span></a>
+      <ul class="nav-links-v2">
+        <li><a href="#hero-v2">Home</a></li>
+        <li><a href="#services-v2">Experiences</a></li>
+        <li><a href="#portfolio-v2">Portfolio</a></li>
+        <li><a href="#studio-v2">The Studio</a></li>
+        <li><a href="#contact-v2">Inquiry</a></li>
+      </ul>
+      <a href="#contact-v2" class="btn-v2" style="padding: 0.6rem 1.5rem; font-size: 0.7rem;">Get a Quote</a>
+    </div>
+  </nav>
+
+  <!-- HERO v2 -->
+  <header id="hero-v2">
+    <div class="hero-visual">
+      <img src="pichwai_mural_1.jpg" alt="FastArt Pro Masterpiece" />
+    </div>
+    <div class="hero-content-v2">
+      <span class="section-tag">Established 2016</span>
+      <h1 class="staggered-title">
+        <span>Walls That</span>
+        <span>Tell Stories</span>
+      </h1>
+      <p style="margin-top: 2rem; max-width: 500px; color: var(--text-muted);">
+        Noida's premium mural studio where raw brick meets refined artistry. We specialize in large-scale storytelling, urban graffiti, and bespoke interior masterpieces.
+      </p>
+      <div class="hero-stats-v2">
+        <div class="hero-stat-item"><b>500+</b><span>Projects</span></div>
+        <div class="hero-stat-item"><b>8+</b><span>Years</span></div>
+        <div class="hero-stat-item"><b>4.9★</b><span>Rating</span></div>
+      </div>
+      <div style="margin-top: 4rem; display: flex; gap: 1.5rem;">
+        <a href="#portfolio-v2" class="btn-v2">Explore Gallery</a>
+        <a href="#services-v2" style="font-weight: 800; border-bottom: 2px solid var(--accent-terra); padding-bottom: 5px;">Our Methods</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- CLIENT SHOWCASE (Density) -->
+  <section class="section bg-subtle tar">
+    <div class="container">
+      <h3 style="font-family: var(--font-display); font-size: 2rem; margin-bottom: 2rem;">Trusted by Brands</h3>
+      <div style="font-size: 3rem; opacity: 0.2; display: flex; justify-content: flex-end; gap: 4rem; font-style: italic;">
+        <span>GAUR CITY</span>
+        <span>CAFE HUB</span>
+        <span>TECH PARK</span>
+        <span>VIBE BAR</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES v2 (Experience Blocks) -->
+  <section id="services-v2" class="section">
+    <div class="experience-block">
+      <div class="exp-media"><img src="pichwai_mural_2.jpg" alt="Murals" /></div>
+      <div class="exp-info">
+        <span class="section-tag">01. Grand Scale</span>
+        <h2>Large Scale Murals</h2>
+        <p>From towering building facades to expansive corporate walls, we transform massive surfaces into iconic local landmarks. Each stroke is a blend of traditional expertise and modern vision.</p>
+        <a href="murals.html" class="btn-v2">View Collection</a>
+      </div>
+    </div>
+    <div class="experience-block">
+      <div class="exp-media"><img src="cafe_graffiti.jpg" alt="Graffiti" /></div>
+      <div class="exp-info">
+        <span class="section-tag">02. Urban Energy</span>
+        <h2>Graffiti Culture</h2>
+        <p>Bringing the vibrant energy of the streets into your commercial spaces. Bold tags, sharp typography, and aggressive color palettes designed to captivate and energize.</p>
+        <a href="graffiti.html" class="btn-v2">Explore Graffiti</a>
+      </div>
+    </div>
+    <div class="experience-block">
+      <div class="exp-media"><img src="home_interior.jpg" alt="Interior" /></div>
+      <div class="exp-info">
+        <span class="section-tag">03. Bespoke Living</span>
+        <h2>Interior Wall Art</h2>
+        <p>Elegant designs tailored specifically for high-end residential interiors. botanical masterpieces, 3D illusions, and subtle textures that elevate your daily environment.</p>
+        <a href="interior.html" class="btn-v2">See Home Art</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO v2 (Masonry) -->
+  <section id="portfolio-v2" class="section bg-dark">
+    <div class="container">
+      <div class="tal" style="margin-bottom: 5rem;">
+        <span class="section-tag" style="color: var(--accent-gold);">The Gallery</span>
+        <h2 class="staggered-title"><span style="color: #fff;">Curated</span><span style="color: var(--accent-gold);">Collections</span></h2>
+      </div>
+      <div class="masonry-grid">
+        <div class="masonry-item"><img src="office_studio.jpg" alt="Portfolio" /></div>
+        <div class="masonry-item"><img src="car_showroom_graffiti.jpg" alt="Portfolio" /></div>
+        <div class="masonry-item"><img src="vibrant_graffiti.jpg" alt="Portfolio" /></div>
+        <div class="masonry-item"><img src="acrylic_canvas.jpg" alt="Portfolio" /></div>
+        <div class="masonry-item"><img src="bw_portrait_1.jpg" alt="Portfolio" /></div>
+        <div class="masonry-item"><img src="drawing_room.jpg" alt="Portfolio" /></div>
+        <div class="masonry-item"><img src="neon_wall.jpg" alt="Portfolio" /></div>
+        <div class="masonry-item"><img src="p5.png" alt="Portfolio" /></div>
+        <div class="masonry-item"><img src="p1.png" alt="Portfolio" /></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- THE STUDIO (Density) -->
+  <section id="studio-v2" class="section">
+    <div class="container" style="display: grid; grid-template-columns: 1fr 1fr; gap: 5%; align-items: center;">
+      <div>
+        <span class="section-tag">Behind the Scenes</span>
+        <h2 style="font-family: var(--font-display); font-size: 3.5rem; line-height: 1.1;">Crafting the <span style="font-style: italic; color: var(--accent-terra);">Unseen</span></h2>
+        <p style="margin: 2rem 0; color: var(--text-muted);">Our studio is a laboratory of color. We spend hundreds of hours sketching, testing pigments, and preparing surfaces to ensure your project isn't just painted—it's engineered to last.</p>
+        <div style="display: flex; gap: 2rem;">
+          <div><b style="font-size: 1.5rem;">24h</b><p style="font-size: 0.7rem; text-transform: uppercase;">Delivery Available</p></div>
+          <div><b style="font-size: 1.5rem;">UV</b><p style="font-size: 0.7rem; text-transform: uppercase;">Resistance Coating</p></div>
+        </div>
+      </div>
+      <div style="position: relative; height: 500px; background: var(--bg-subtle); border-radius: var(--radius-lg); overflow: hidden;">
+        <img src="p6.png" alt="Studio" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8;" />
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT v2 -->
+  <section id="contact-v2" class="section bg-dark">
+    <div class="container tac">
+      <span class="section-tag" style="color: #fff;">Let's Talk</span>
+      <h2 style="font-family: var(--font-display); font-size: 5rem; color: var(--accent-terra);">Start Your Story</h2>
+      <p style="margin: 2rem auto; max-width: 600px; opacity: 0.7;">Fill out our inquiry form or reach out via WhatsApp for a personalized artistic consultation.</p>
+      <a href="tel:+917840800009" class="btn-v2" style="background: var(--accent-terra);">Call +91-7840800009</a>
+    </div>
+  </section>
+
+  <footer style="padding: 4rem 0; border-top: 1px solid var(--border); background: var(--bg);">
+    <div class="container tac">
+      <p style="font-size: 0.8rem; color: var(--text-muted);">© 2026 FASTART PRO. NOIDA'S PREMIUM MURAL STUDIO. <a href="404.html">SITEMAP</a></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
